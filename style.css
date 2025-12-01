@@ -95,33 +95,34 @@ select {
 }
 
 .type-selector {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+  display: flex;
   gap: 10px;
-  margin-bottom: 20px;
+  margin-top: 8px;
 }
 
 .type-btn {
-  padding: 14px;
-        border: 2px solid #e2e8f0;
-        border-radius: 10px;
-        background: #f7fafc;
-        cursor: pointer;
-        font-weight: 600;
-        font-size: 16px;
-        transition: all 0.3s ease;
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  background: #f7fafc;
+  border: 2px solid #e2e8f0;
+  color: #3b3b3bff;
+  font-weight: bold;
+  transition: 0.35s ease-in-out;
 }
 
-/* BUY active */
 .type-btn.buy-active {
   background: #004b51;
   transform: scale(1.05);
+  color: white;
 }
 
-/* SELL active */
 .type-btn.sell-active {
   background: #8b0000;
   transform: scale(1.05);
+  color: white;
 }
 
 /* Hover effect */
